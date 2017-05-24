@@ -26,7 +26,7 @@
 ### 음성합성
 >gTTS를 이용하여 사용자의 질의에 해당하는 답변을 mp3파일로 생성하여 사용자에게 출력
 
-### 참고문서
+## 참고문서
 [Speech Recognition] (https://github.com/Uberi/speech_recognition)
 
 [KoNLPy] (http://konlpy-ko.readthedocs.io/ko/v0.4.3/)
